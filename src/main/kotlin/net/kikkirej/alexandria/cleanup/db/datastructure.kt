@@ -1,9 +1,9 @@
 package net.kikkirej.alexandria.cleanup.db
 
 import org.springframework.data.repository.CrudRepository
-import javax.persistence.Entity
-import javax.persistence.Id
-import javax.persistence.ManyToOne
+import jakarta.persistence.Entity
+import jakarta.persistence.Id
+import jakarta.persistence.ManyToOne
 
 @Entity(name = "version")
 class Version(@Id var id: Long,
